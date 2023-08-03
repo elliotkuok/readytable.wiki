@@ -8,4 +8,4 @@ Welcome to the open-table-clone wiki!
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components ](frontend-routes)
-+ [Backend Routes](backend-routes
++ [Backend Routes](backend-routes)
