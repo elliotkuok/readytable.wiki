@@ -8,3 +8,34 @@
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    | not null                  |
 | `phone_number`    | string    | not null, indexed         |
+
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+- `has_many :reservations`
+- `has_many :reviews, through: :reservations`
+
+# `restaurants`
+| Column Name     | Data Type | Details               |
+|-----------------|-----------|-----------------------|
+| `id`              | bigint    | not null, primary key |
+| `name`            | string    | not null, indexed     |
+| `address`         | string    | not null              |
+| `description`     | text      | not null, limit: 280  |
+| `phone`           | string    | not null              |
+| `cuisine`         | string    | not null              |
+| `price`           | string    | not null              |
+| `rating`          | float     |                       |
+| `neighborhood`    | array     | not null              |
+| `hours`           | string    |                       |
+| `dining_style`    | string    |                       |
+| `dress_code`      | string    |                       |
+| `parking_details` | string    |                       |
+| `website`         | string    |                       |
+| `created_at`      | datetime  | not null              |
+| `updated_at`      | datetime  | not null              |
+
+- index on `name`
+- index on `cuisine` //please confirm
+- index on `neighborhood` //please confirm
+- `has_many :reservations`
+- `has_many :reviews` //please confirm if through :reservations is not needed
