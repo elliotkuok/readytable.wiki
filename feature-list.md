@@ -16,8 +16,8 @@ ReadyTable, an OpenTable clone, is a restaurant reservation application.
 
 ## 4. Reservations - CRUD
 * Create, Read, Update, and Delete (CRUD) functionality for reservations.
-** Users can make a reservation through restaurant index on the homepage
-** Users can make a reservation through restaurant page
+*>  Users can make a reservation through restaurant index on the homepage
+*>  Users can make a reservation through restaurant page
 * A created reservation will consist of a first name, last name, phone number, email, occasion (optional), special request (optional)
 * Availability check for reservation times
 * Confirmation of reservation screen
