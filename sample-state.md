@@ -1,4 +1,5 @@
-javascript```{
+javascript``` 
+{
     entities: {
     users: {
       1: {
@@ -137,4 +138,5 @@ javascript```{
   session: { 
     currentUser: 1
   }
-}```
+}
+```
