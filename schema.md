@@ -39,3 +39,26 @@
 - index on `neighborhood` //please confirm
 - `has_many :reservations`
 - `has_many :reviews` //please confirm if through :reservations is not needed
+
+# `reservations`
+| Column Name     | Data Type | Details                        |
+|-----------------|-----------|--------------------------------|
+| id              | bigint    | not null, primary key          |
+| restaurant_id   | integer   | not null, foreign key, indexed |
+| user_id         | integer   | not null, foreign key, indexed |
+| first_name      | string    | not null                       |
+| last_name       | string    | not null                       |
+| date            | string    | not null                       |
+| time            | string    | not null                       |
+| party_size      | integer   | not null                       |
+| occasion        | string    |                                |
+| special_request | string    |                                |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
+
+- index on `restaurant_id`
+- index on `user_id`
+- index on [user_id, restaurant_id], unique: true
+- `belongs_to user`
+- `belongs_to restaurant`
+- `belongs_to review`
