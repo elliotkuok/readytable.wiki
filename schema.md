@@ -62,3 +62,23 @@
 - `belongs_to user`
 - `belongs_to restaurant`
 - `belongs_to review`
+
+# reviews
+| Column Name     | Data Type | Details               |
+|-----------------|-----------|-----------------------|
+| id              | bigint    | not null, primary key |
+| user_id         | integer   | not null, foreign key |
+| restaurant_id   | integer   | not null, foreign key |
+| body            | string    |                       |
+| overall_rating  | integer   | not null              |
+| food_rating     | integer   | not null              |
+| service_rating  | integer   | not null              |
+| ambience_rating | integer   | not null              |
+| value_rating    | integer   | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+- index on `user_id`
+- index on `restaurant_id`
+- `belongs_to user`
+- `belongs_to restaurant`
