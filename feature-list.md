@@ -30,6 +30,7 @@ ReadyTable, an OpenTable clone, is a restaurant reservation application.
 
 ## 5. Search (08/22, 2 days) 
 - Users search for restaurants by a specific date, time, and party size from a dropdown list, with an input of Location/Restaurant/Cuisine in a text box. 
+    - Before submitting search button, users will see results with matching keywords split by category (matching via location, restaurant name, or cuisine)
     - User can make a reservation via the search results.
 - All pages will have a search icon button in the navigation that opens a pop up with same search component as above
 - Search will return results with restaurant objects consisting of an image, restaurant name, rating, price range, cuisine type, location, and available table times close to input time
