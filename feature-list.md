@@ -7,7 +7,7 @@ ReadyTable, an OpenTable clone, is a restaurant reservation application.
 ## 2. New account creation, login, and guest/demo login (08/14, 2 days)
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (reserve table, make reviews, view upcoming/previous bookings)
+- Users can't use certain features without logging in (reserve table, make reviews, view upcoming/previous bookings) // Please advise about making reservations if not logged in. Seems like it would be a lot more coding needed
 
 ## 3. Restaurants (08/16, 2 days)
 - Restaurant pages have an information/description section, reservation sidebar, additional information sidebar, and a map displaying its location and address.
