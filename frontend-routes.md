@@ -1,0 +1,26 @@
+- `/`
+    - `SearchBar`
+    - `SessionForm` (login/sign up modal) //Do I need to list the navbar components for all paths?
+    - `RestaurantIndex`
+        - `RestaurantComponent`
+- `/users/:userId`
+    - `UserInfo`
+    - `UpcomingReservations`
+        - `ReservationComponent`
+            - `ReservationLink` (`/reservations/:id`)
+                - `ModifyLink` (`/reservations/:id/edit`)
+                - `CancelButton`
+    - `PastReservations`
+        - `ReservationComponent`
+            - `WriteReviewLink` (`/reservations/:id`)
+- `/restaurants/:restaurantId`
+    - `RestaurantInfo` //Do I need to list sub components like the map, additional info, and photo?
+    - `TableAvailabilityForm`
+    - `ReviewsIndex`
+- `/reservations/reserve` //openTable has a separate path for reservations but could I just render the component via something like /restaurants/:restaurantId/reserve?
+    - `ReservationForm`
+- `/search`
+    - `SearchBar`
+    - `SearchResultIndex`
+        - `RestaurantComponent`
+    
