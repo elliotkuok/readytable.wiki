@@ -5,8 +5,8 @@
 
 ## API Endpoints
 ### `users`
-- `GET /api/users/:id` - Retrieves user information, current reservations, places they've dined
-- `POST /api/users` - User sign up
+- `GET /api/users/:id` - retrieves user information, current reservations, places they've dined
+- `POST /api/users` - user sign up
 
 ### `session`
 - `GET /api/session` - restore session
@@ -24,7 +24,7 @@
 - `DELETE /api/reservations/:id` - deletes a reservation
 
 ### `reviews`
-- `POST /api/reviews` - Create a review
-- `DELETE /api/reviews/:id` - Delete a review
-- `PATCH /api/reviews/:id` - Edit a review
+- `POST /api/reviews` - create a review
+- `DELETE /api/reviews/:id` - delete a review
+- `PATCH /api/reviews/:id` - edit a review
 
