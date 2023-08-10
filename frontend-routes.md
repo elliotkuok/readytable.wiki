@@ -1,3 +1,4 @@
+#Frontend Routes
 - `/`
     - `SearchBar`
     - `SessionForm` (login/sign up modal) //Do I need to list the navbar components for all paths?
