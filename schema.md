@@ -55,6 +55,8 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
+add review_id
+
 - index on `restaurant_id`
 - index on `user_id`
 - index on [user_id, restaurant_id], unique: true // ask how to fix this - Is this just logic i should check later just not as a validation?
