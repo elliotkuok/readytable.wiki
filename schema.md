@@ -7,10 +7,11 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    | not null                  |
-| `phone_number`    | string    | not null, indexed         |
+| `phone_number`    | string    | not null, indexed, unique |
 
 - index on `email, unique: true`
 - index on `session_token, unique: true`
+- index on `phone_number, unique: true`
 - `has_many :reservations`
 - `has_many :reviews, through: :reservations`
 
@@ -35,8 +36,8 @@
 | `updated_at`      | datetime  | not null              |
 
 - index on `name`
-- index on `cuisine` //please confirm
-- index on `neighborhood` //please confirm
+- index on `cuisine`
+- index on `neighborhood`
 - `has_many :reservations`
 - `has_many :reviews` //please confirm if through :reservations is not needed
 
@@ -46,8 +47,6 @@
 | id              | bigint    | not null, primary key          |
 | restaurant_id   | integer   | not null, foreign key, indexed |
 | user_id         | integer   | not null, foreign key, indexed |
-| first_name      | string    | not null                       |
-| last_name       | string    | not null                       |
 | date            | string    | not null                       |
 | time            | string    | not null                       |
 | party_size      | integer   | not null                       |
@@ -58,7 +57,7 @@
 
 - index on `restaurant_id`
 - index on `user_id`
-- index on [user_id, restaurant_id], unique: true
+- index on [user_id, restaurant_id], unique: true // ask how to fix this - Is this just logic i should check later just not as a validation?
 - `belongs_to user`
 - `belongs_to restaurant`
 - `belongs_to review`
