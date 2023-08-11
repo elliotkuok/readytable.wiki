@@ -39,7 +39,7 @@
 - index on `cuisine`
 - index on `neighborhood`
 - `has_many :reservations`
-- `has_many :reviews` //please confirm if through :reservations is not needed
+- `has_many :reviews`
 
 # `reservations`
 | Column Name     | Data Type | Details                        |
@@ -47,6 +47,7 @@
 | id              | bigint    | not null, primary key          |
 | restaurant_id   | integer   | not null, foreign key, indexed |
 | user_id         | integer   | not null, foreign key, indexed |
+| review_id       | integer   | foreign key, indexed           |
 | date            | string    | not null                       |
 | time            | string    | not null                       |
 | party_size      | integer   | not null                       |
@@ -55,11 +56,9 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-add review_id
-
 - index on `restaurant_id`
 - index on `user_id`
-- index on [user_id, restaurant_id], unique: true // ask how to fix this - Is this just logic i should check later just not as a validation?
+- index on `review_id`
 - `belongs_to user`
 - `belongs_to restaurant`
 - `belongs_to review`
@@ -68,8 +67,7 @@ add review_id
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | id              | bigint    | not null, primary key |
-| user_id         | integer   | not null, foreign key |
-| restaurant_id   | integer   | not null, foreign key |
+| reservation_id  | integer   | not null, foreign key |
 | body            | string    |                       |
 | overall_rating  | integer   | not null              |
 | food_rating     | integer   | not null              |
@@ -79,7 +77,6 @@ add review_id
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-- index on `user_id`
-- index on `restaurant_id`
-- `belongs_to user`
-- `belongs_to restaurant`
+- index on `reservation_id`
+- index on [user_id, restaurant_id], unique: true
+- `belongs_to reservation`
