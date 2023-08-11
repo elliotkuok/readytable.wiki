@@ -99,8 +99,7 @@
     reviews: {
       1: {
         id: 1,
-        userId: 1,
-        restaurantId: 1,
+        reservationId: 1,
         body: "Had a wonderful dining experience.",
         overallRating: 5,
         foodRating: 5,
@@ -112,8 +111,7 @@
       },
       2: {
         id: 2,
-        userId: 1,
-        restaurantId: 1,
+        reservationId: 3,
         body: "Great food and ambiance.",
         overallRating: 4,
         foodRating: 4,
