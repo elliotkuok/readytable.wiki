@@ -78,5 +78,4 @@
 | updated_at      | datetime  | not null              |
 
 - index on `reservation_id`
-- index on [user_id, restaurant_id], unique: true
 - `belongs_to reservation`
