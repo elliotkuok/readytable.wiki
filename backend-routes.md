@@ -17,7 +17,7 @@
 - `GET /api/restaurants` - returns all restaurants (then filtered by search parameters)
 - `GET /api/restaurants/:id` - returns info of a restaurant with matching id
 
-### `reservations` //can we talk about this and the reviews routes? I feel like I don't have a good grasp on what's going on
+### `reservations`
 - `GET /api/reservations/:id` - returns info of a given reservation
 - `POST /api/reservations/reserve` - creates a reservation
 - `PATCH /api/reservations/:id` - edits a reservation
