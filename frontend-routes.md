@@ -1,7 +1,11 @@
 # Frontend Routes
+- All paths will have a navbar component
+    - logo
+    - `SessionForm` (login/sign up modal)
+    - `SearchBarModal`
+
 - `/`
     - `SearchBar`
-    - `SessionForm` (login/sign up modal) //Do I need to list the navbar components for all paths?
     - `RestaurantIndex`
         - `RestaurantComponent`
 - `/users/:userId`
@@ -15,10 +19,14 @@
         - `ReservationComponent`
             - `WriteReviewLink` (`/reservations/:id`)
 - `/restaurants/:restaurantId`
-    - `RestaurantInfo` //Do I need to list sub components like the map, additional info, and photo?
+    - `RestaurantInfo`
+        - `LandingImage`
+        - `BasicInfo`
+        - `Map`
+        - `AdditionalInfo`
     - `TableAvailabilityForm`
     - `ReviewsIndex`
-- `/reservations/reserve` //openTable has a separate path for reservations but could I just render the component via something like /restaurants/:restaurantId/reserve?
+- `/reservations/reserve`
     - `ReservationForm`
 - `/search`
     - `SearchBar`
