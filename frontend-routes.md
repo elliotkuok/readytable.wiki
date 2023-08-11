@@ -1,6 +1,6 @@
 # Frontend Routes
 - All paths will have a navbar component
-    - logo
+    - `LogoComponent`
     - `SessionForm` (login/sign up modal)
     - `SearchBarModal`
 
