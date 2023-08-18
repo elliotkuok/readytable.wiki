@@ -26,7 +26,7 @@
 | `cuisine`         | string    | not null              |
 | `price`           | string    | not null              |
 | `rating`          | float     |                       |
-| `neighborhood`    | array     | not null              |
+| `neighborhood`    | string     | not null              |
 | `hours`           | string    |                       |
 | `dining_style`    | string    |                       |
 | `dress_code`      | string    |                       |
