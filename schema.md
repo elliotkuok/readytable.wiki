@@ -23,10 +23,10 @@
 | `address`         | string    | not null              |
 | `description`     | text      | not null, limit: 500  |
 | `phone`           | string    | not null              |
-| `cuisine`         | string    | not null              |
+| `cuisine`         | string    | not null, indexed     |
 | `price`           | string    | not null              |
 | `rating`          | float     |                       |
-| `neighborhood`    | string     | not null              |
+| `neighborhood`    | string    | not null, indexed     |
 | `hours`           | string    |                       |
 | `dining_style`    | string    |                       |
 | `dress_code`      | string    |                       |
