@@ -21,7 +21,7 @@
 | `id`              | bigint    | not null, primary key |
 | `name`            | string    | not null, indexed     |
 | `address`         | string    | not null              |
-| `description`     | text      | not null, limit: 280  |
+| `description`     | text      | not null, limit: 500  |
 | `phone`           | string    | not null              |
 | `cuisine`         | string    | not null              |
 | `price`           | string    | not null              |
